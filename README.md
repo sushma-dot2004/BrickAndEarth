@@ -1,0 +1,1 @@
+The Brick and Earth project is a modern, responsive frontend website designed for a construction and real estate company. The website showcases the company’s services, projects, and expertise in building residential and commercial properties. It focuses on providing a user-friendly experience with a clean layout and visually appealing design.
